@@ -39,7 +39,7 @@ What I see is that there's a lot of spread at every price. More expensive school
 ## Same Earnings, Half the Price
 <vegachart schema-url="{{ site.baseurl }}/assets/json/type_chart.json" style="width: 100%"></vegachart>
 
-This chart boils the scatter plot down to one comparison. For each type of school, the light gray bar is the typical yearly cost and the purple bar is the typical earnings 10 years after starting college. Public schools cost about $25,600 a year and the private non-profits cost about $52,200, roughly twice as much, but their former students end up earning almost exactly the same, around $59,000. Private for-profit schools land in the middle on price but at the bottom on earnings. I made this chart myself in Python using College Scorecard data. The code is in my ([analysis noteboook]("https://github.com/coltonmurph/coltonmurph.github.io/blob/main/python_notebooks/Scorecard_Workbook.ipynb))
+This chart boils the scatter plot down to one comparison. For each type of school, the light gray bar is the typical yearly cost and the purple bar is the typical earnings 10 years after starting college. Public schools cost about $25,600 a year and the private non-profits cost about $52,200, roughly twice as much, but their former students end up earning almost exactly the same, around $59,000. Private for-profit schools land in the middle on price but at the bottom on earnings. I made this chart myself in Python using College Scorecard data.
 
 ## The Cost After Graduation: Student Loans
 <vegachart schema-url="{{ site.baseurl }}/assets/json/debt_dash.json" style="width: 100%"></vegachart>
