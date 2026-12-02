@@ -26,13 +26,13 @@ Source: U.S. Bureau of Labor Statistics Earnings and unemployment rates by educa
 
 Before comparing colleges to each other it helps to know whether a bachelor's degree is worth it in general. This chart from the U.S. Bureau of Labor Statistics says yes on average. In 2025, a typical full time worker with a bachelor's earned $1,578 a week compared to $966 for someone with a high school diploma. That's about 60% more or roughly $31,800 more per year which is a massive gap. Degree holders were also less likely to be out of work with a 2.8% unemployment compared to 4.3% for high school graduates. So a degree pays off on average. The real question is how much you should pay for one.
 
-## Explore It Yourself: Cost vs. Earnings
+## Explore It Yourself: Cost vs. Earnings and Grad Rates
 
 <vegachart schema-url="{{ site.baseurl }}/assets/json/Earn_OT_Dash.json" style="width: 100%"></vegachart>
 
-This chart compares the cost of attendance vs the median earnings of a student 10 years after starting college . Each dot is a different college. Dots farther right cost more per year, and dots higher up are colleges whose students earn more at the median. The colors show what kind of school it is, blue for public, orange for private nonprofit and green for private for profit. 
+The main chart compares the cost of attendance vs the median earnings of a student 10 years after starting college . Each dot is a different college. Dots farther right cost more per year, and dots higher up are colleges whose students earn more at the median. The colors show what kind of school it is, blue for public, orange for private nonprofit and green for private for profit. 
 
-How to use it: Hover over any dot to see the school's name, location, cost, earnings, graduation rate and typical student loan debt. Click and drag a box over a group of dots and the bottom chart updates to show how earnings grow for the schools you picked 6, 8, and 10 years after starting college. You can double click to clear your box. You can also use the pick a state dropdown to highlight one state's schools. The bottom chart then only shows that state.
+How to use it: Hover over any dot to see the school's name, location, cost, earnings, graduation rate and typical student loan debt. Click and drag a box over a group of dots and the bottom tiles and histogram update. The tiles show how earnings grow for the schools you picked 6, 8, and 10 years after starting college. The histogram shows how many colleges had a graduation rate in that percentage. You can double click to clear your box. You can also use the pick a state dropdown to highlight one state's schools. The tiles and histogram then only shows that states data.
 
 What I see is that there's a lot of spread at every price. More expensive schools do tend to have higher earnings, especially the very expensive ones in the top right. But plenty of $20,000-per-year public schools match or beat private schools that cost two to three times as much. 
 
@@ -44,7 +44,7 @@ This chart boils the scatter plot down to one comparison. For each type of schoo
 ## The Cost After Graduation: Student Loans
 <vegachart schema-url="{{ site.baseurl }}/assets/json/debt_dash.json" style="width: 100%"></vegachart>
 
-The price of college doesn't end at graduation. Most students borrow, and the loan payments follow them for years. The top chart shows each school's typical (median) student loan debt at graduation against its typical earnings 10 years after starting. Drag a box over any group of dots, and the bottom chart shows what share of a typical monthly paycheck goes to the monthly loan payment (Debt numbers are missing for 67 schools, so they don't appear here.) I also made this chart myself in Python using College Scorecard data. The code is in my ([analysis noteboook]("https://github.com/coltonmurph/coltonmurph.github.io/blob/main/python_notebooks/Scorecard_Workbook.ipynb))
+The price of college doesn't end at graduation. Most students borrow, and the loan payments follow them for years. The top chart shows each school's typical (median) student loan debt at graduation against its typical earnings 10 years after starting. Drag a box over any group of dots, and the bottom chart shows what share of a typical monthly paycheck goes to the monthly loan payment (Debt numbers are missing for 67 schools, so they don't appear here.) I also made this chart myself in Python using College Scorecard data. The code is in my analysis notebook.
 
 Two things stand out. First, borrowing more doesn't mean earning more. The dots don't trend upward from left to right, so schools where students take on bigger loans don't seem to produce higher earners. Second, for-profit students get hit twice. Their typical debt is the highest and they also earn the least. Across all schools a typical for-profit graduate's loan payment takes about 9% of their monthly paycheck, about double what public school graduates pay and well above the 5.3% that private non-profits pay.
 
